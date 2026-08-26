@@ -1,0 +1,38 @@
+graph TD
+    %% Estilos Generales
+    classDef problema fill:#FFD2D2,stroke:#D32F2F,stroke-width:2px,color:#000;
+    classDef estrategia fill:#E3F2FD,stroke:#1976D2,stroke-width:2px,color:#000;
+    classDef etapas fill:#FFF3E0,stroke:#F57C00,stroke-width:2px,color:#000;
+    classDef resultados fill:#E8F5E9,stroke:#388E3C,stroke-width:2px,color:#000;
+
+    %% Bloque Problema
+    P[❌ PROBLEMA:<br>Gestión Fragmentada] --> INT
+
+    %% Bloque Estrategia
+    subgraph INT [Estrategia de Integración]
+        E[FRMS<br>Gestión de Fatiga] + S[Salutogénesis<br>Promoción de Salud]
+    end
+    INT --> E1
+
+    %% Bloque Etapas de Implementación
+    subgraph Etapas [Ruta de Implementación]
+        E1[1. Diagnóstico Inicial<br><small>Turnos, Incidentes, CEAL, VET</small>] --> E2
+        E2[2. Vigilancia Integrada<br><small>Indicadores Operaciones + Salud + Bienestar</small>] --> E3
+        E3[3. Protocolos de Respuesta<br><small>Refuerzo de Alertas + SOC</small>] --> E4
+        E4[4. Programas Calidad de Vida<br><small>Sueño, Nutrición, Deporte, Liderazgo</small>] --> E5
+        E5[5. Mejora Continua<br><small>Evaluación y Ajuste</small>]
+    end
+    Etapas --> R
+
+    %% Bloque Resultados
+    subgraph R [Resultados y Valor Generado]
+        direction LR
+        R1[• Seguridad<br>• Salud<br>• Bienestar<br>• Adaptabilidad]
+        R2[✅ Capacidad adaptativa<br>✅ Recuperación<br>✅ Bienestar<br>✅ Seguridad<br>✅ Sostenibilidad laboral]    
+    end
+
+    %% Asignación de Estilos
+    class P problema;
+    class E,S,INT estrategia;
+    class E1,E2,E3,E4,E5 etapas;
+    class R,R1,R2 resultados;
